@@ -112,18 +112,6 @@ flowchart TD
 | **การแสดงผล** | `Matplotlib` | สร้างกราฟ `01_choose_k.png`, `02_pca_clusters.png` และ `03_cluster_profiles.png` |
 | **เวอร์ชันและการเผยแพร่** | `Git`, `GitHub` (`README.md`, `.gitignore`) | เก็บซอร์สโค้ด ผลลัพธ์ และกันไม่ให้ push ไฟล์ข้อมูลขนาดใหญ่ |
 
-## สรุปผล
-
-การจัดกลุ่มโปรไฟล์การใช้ไฟฟ้าครัวเรือนรายวัน (1,418 วัน, 24 ชั่วโมงต่อวัน) ด้วย **K-Means** ที่ `k = 2` ให้ผลลัพธ์ดีกว่า **Agglomerative Clustering** ในทุกตัวชี้วัด (Silhouette `0.203` vs `0.110`, Davies-Bouldin `2.057` vs `2.190`, Calinski-Harabasz `292.2` vs `224.0`) และสามารถแยกวันที่มีระดับการใช้ไฟต่างกันได้สอดคล้องกับวันหยุดและฤดูกาล
-- **ข้อสรุปเชิงประเมิน:** ค่า Silhouette `0.203` และ PCA 2 มิติ (44%) ชี้ว่าทั้งสองกลุ่มยังทับซ้อนกันพอสมควรตามธรรมชาติของพฤติกรรมที่ต่อเนื่อง จึงเหมาะใช้ประกอบการพยากรณ์ การวางแผนกำลังผลิต และรณรงค์ลดการใช้ไฟช่วงค่ำ ตอน 19:00–21:00 น.
-
-## เอกสารอ้างอิง
-
-1. Georges Hebrail & Alice Berard, *Individual Household Electric Power Consumption*, UCI Machine Learning Repository / Kaggle: https://www.kaggle.com/datasets/uciml/electric-power-consumption-data-set
-2. Pedregosa et al., *Scikit-learn: Machine Learning in Python*, Journal of Machine Learning Research (Clustering & Metrics): https://scikit-learn.org/stable/modules/clustering.html
-3. Hunter, J. D., *Matplotlib: A 2D Graphics Environment*, Computing in Science & Engineering: https://matplotlib.org/stable/
-4. McKinney, W., *Data Structures for Statistical Computing in Python* (pandas): https://pandas.pydata.org/docs/
-
 ## การติดตั้งและการใช้งาน
 
 1. **ติดตั้งไลบรารี**
@@ -145,4 +133,16 @@ flowchart TD
 
 4. **ตรวจสอบผลลัพธ์**  
    ไฟล์กราฟและตารางจะถูกสร้างในโฟลเดอร์ `results/` ได้แก่ `01_choose_k.png`, `02_pca_clusters.png`, `03_cluster_profiles.png`, `k_selection.csv`, `model_compare.csv`, `cluster_centers.csv` และ `daily_labels.csv`
+
    
+## สรุปผล
+
+การจัดกลุ่มโปรไฟล์การใช้ไฟฟ้าครัวเรือนรายวัน (1,418 วัน, 24 ชั่วโมงต่อวัน) ด้วย **K-Means** ที่ `k = 2` ให้ผลลัพธ์ดีกว่า **Agglomerative Clustering** ในทุกตัวชี้วัด (Silhouette `0.203` vs `0.110`, Davies-Bouldin `2.057` vs `2.190`, Calinski-Harabasz `292.2` vs `224.0`) และสามารถแยกวันที่มีระดับการใช้ไฟต่างกันได้สอดคล้องกับวันหยุดและฤดูกาล
+- **ข้อสรุปเชิงประเมิน:** ค่า Silhouette `0.203` และ PCA 2 มิติ (44%) ชี้ว่าทั้งสองกลุ่มยังทับซ้อนกันพอสมควรตามธรรมชาติของพฤติกรรมที่ต่อเนื่อง จึงเหมาะใช้ประกอบการพยากรณ์ การวางแผนกำลังผลิต และรณรงค์ลดการใช้ไฟช่วงค่ำ ตอน 19:00–21:00 น.
+
+## เอกสารอ้างอิง
+
+1. Georges Hebrail & Alice Berard, *Individual Household Electric Power Consumption*, UCI Machine Learning Repository / Kaggle: https://www.kaggle.com/datasets/uciml/electric-power-consumption-data-set
+2. Pedregosa et al., *Scikit-learn: Machine Learning in Python*, Journal of Machine Learning Research (Clustering & Metrics): https://scikit-learn.org/stable/modules/clustering.html
+3. Hunter, J. D., *Matplotlib: A 2D Graphics Environment*, Computing in Science & Engineering: https://matplotlib.org/stable/
+4. McKinney, W., *Data Structures for Statistical Computing in Python* (pandas): https://pandas.pydata.org/docs/
