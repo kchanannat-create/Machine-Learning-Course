@@ -1,4 +1,3 @@
-"""ML-03: จำแนกจังหวะการเต้นของหัวใจจากสัญญาณ ECG ด้วย Decision Tree"""
 from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
@@ -50,7 +49,6 @@ def main():
     X_test, y_test = load("mitbih_test.csv")
     labels = list(range(len(CLASSES)))
 
-    # สำรวจข้อมูล
     plt.bar(CLASSES, np.bincount(y_train, minlength=5))
     plt.title("Class distribution (train)")
     plt.ylabel("Beats")
@@ -62,7 +60,6 @@ def main():
     plt.legend()
     save("sample_beats.png")
 
-    # จูนพารามิเตอร์ด้วย Cross-validation บนชุดฝึกเท่านั้น
     search = GridSearchCV(
         DecisionTreeClassifier(class_weight="balanced", random_state=SEED),
         {"criterion": ["gini", "entropy"],
