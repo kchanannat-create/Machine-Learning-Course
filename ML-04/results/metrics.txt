@@ -1,0 +1,15 @@
+Best parameters: {'k': 3, 'weights': 'distance', 'scale': False}
+Accuracy: 0.9770
+Macro F1: 0.8810
+
+                      precision    recall  f1-score   support
+
+          N (Normal)     0.9817    0.9946    0.9881     18118
+S (Supraventricular)     0.8838    0.6978    0.7799       556
+     V (Ventricular)     0.9470    0.9123    0.9293      1448
+          F (Fusion)     0.7817    0.6852    0.7303       162
+         Q (Unknown)     0.9923    0.9627    0.9773      1608
+
+            accuracy                         0.9770     21892
+           macro avg     0.9173    0.8505    0.8810     21892
+        weighted avg     0.9762    0.9770    0.9762     21892
